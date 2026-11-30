@@ -9,21 +9,31 @@
   <body>
     <main>
       <section class="backgroundImg">
-        <img src="imgs/image_45cf2308.jpg" alt="">
+        <img src="imgs/image_45cf2308.jpg" alt="" />
       </section>
-      <section>
-        <p>Ainda não tem cadastro?</p>
-        <button>Crie um Perfil</button>
-        <form action="">
+
+      <section class="login">
+        <section class="criarPerfil">
+          <p>Ainda não tem cadastro?</p>
+          <button>Crie um Perfil</button>
+        </section>
+
+        <section class="loginForm">
+          <span>Tenha acesso exclusivo a plataforma</span>
+          <form action="">
             <label for="email">Email</label>
-            <input id="email" name="email" type="email" placeholder="">
+            <input id="email" name="email" type="email" placeholder="" />
 
             <label for="senha">Senha</label>
-            <input id="senha" name="senha" type="password" placeholder="">
+            <input id="senha" name="senha" type="password" placeholder="" />
+
+            <input type="checkbox" id="lembrarSenha" name="lembrarSenha" />
+            <label for="lembrarSenha">Lembrar de mim</label>
             <button type="submit">Entrar</button>
 
             <a href="#">Esqueceu sua senha?</a>
-        </form>
+          </form>
+        </section>
       </section>
     </main>
   </body>
